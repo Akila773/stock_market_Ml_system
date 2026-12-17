@@ -1,0 +1,55 @@
+{
+    "model_file": "models\\stock_news_weather_model.pkl",
+    "stocks": [
+        "AAPL",
+        "AMZN",
+        "GOOGL",
+        "JPM",
+        "META",
+        "MSFT",
+        "NFLX",
+        "NVDA",
+        "TSLA"
+    ],
+    "features": [
+        "Return_1D",
+        "Return_5D",
+        "RSI_14",
+        "MACD",
+        "News_Sentiment",
+        "News_Volume",
+        "Weather_Temperature",
+        "Weather_Precipitation",
+        "Weather_Wind",
+        "Weather_Humidity",
+        "Extreme_Weather",
+        "Temperature_Anomaly"
+    ],
+    "target": {
+        "name": "Target",
+        "DOWN": 0,
+        "UP": 1,
+        "future_days": 5,
+        "threshold": 0.01
+    },
+    "information_lag_days": 1,
+    "training": {
+        "train_ratio": 0.8,
+        "random_state": 42
+    },
+    "model_parameters": {
+        "objective": "binary:logistic",
+        "n_estimators": 500,
+        "max_depth": 4,
+        "learning_rate": 0.03,
+        "min_child_weight": 5,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "gamma": 0.1,
+        "reg_alpha": 0.1,
+        "reg_lambda": 2.0,
+        "eval_metric": "logloss",
+        "tree_method": "hist"
+    },
+    "created_at": "2026-08-25T12:41:33.223114"
+}
